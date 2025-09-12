@@ -3,3 +3,5 @@ function loop1000(){
         echo "$i"
         done
 }
+
+echo "test"
